@@ -1,0 +1,3 @@
+C:/Users/Gerson/OneDrive/Documents/figuras y grupos de fuguras/cmake-build-debug/CMakeFiles/figuras_y_grupos_de_fuguras.dir
+C:/Users/Gerson/OneDrive/Documents/figuras y grupos de fuguras/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Gerson/OneDrive/Documents/figuras y grupos de fuguras/cmake-build-debug/CMakeFiles/rebuild_cache.dir
